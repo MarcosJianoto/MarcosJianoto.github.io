@@ -1,0 +1,14 @@
+{
+    "versao":  "1.2.6",
+    "url":  "https://github.com/MarcosJianoto/jianoto-optimizer-releases/releases/download/v1.2.6/JianotoOptimizerSetup-1.2.6.exe",
+    "sha256":  "5b4c5af2725d6646362825b2a714458c724dec56eab9aa30c5982eb2fed0c07d",
+    "tamanho":  142460736,
+    "publicado_em":  "2026-12-24",
+    "notas":  "",
+    "conjunto":  "7d960a582047c690",
+    "pacote_exe":  {
+                       "url":  "https://github.com/MarcosJianoto/jianoto-optimizer-releases/releases/download/v1.2.6/JianotoOptimizer-exe-1.2.6.zip",
+                       "sha256":  "5734a04534e437622ff68274180607e0225b2d7955b5fe7a3ce521f7e281dde2",
+                       "tamanho":  23018114
+                   }
+}
